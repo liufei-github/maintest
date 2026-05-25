@@ -1,0 +1,315 @@
+/* 各个页面相同的样式表 : 头, 尾部 */
+
+/* 站头top部分样式 */
+header .top {
+    height: 50px;
+    background-color: #333;
+}
+
+header .top li {
+    float: left;
+    margin: 18px 0;
+    padding: 0 16px;
+    height: 14px;
+    font: 14px/1 'PingFangSC-Regular', '微软雅黑';
+    border-right: 1px solid #666;
+}
+
+header .top li a {
+    color: #dcdcdc;
+}
+
+header .top li:last-child {
+    position: relative;
+    border-right: none;
+    margin-left: 16px;
+}
+
+header .top li span {
+    position: absolute;
+    width: 11px;
+    height: 16px;
+    top: -1px;
+    left: 0px;
+    background: url(../images/sprites.png) -160px -70px;
+}
+
+/* 站头bottom部分样式 */
+header .bottom {
+    height: 70px;
+    margin: 30px auto;
+}
+
+/* logo */
+header .bottom .logo img {
+    height: 70px;
+}
+
+/* 导航 */
+header .bottom nav {
+    margin-left: 16px;
+}
+
+header .bottom nav a {
+    margin: 0 24px;
+    padding-bottom: 8px;
+    line-height: 70px;
+    color: #333;
+}
+
+header .bottom nav a:hover {
+    border-bottom: 1px solid #27ba9b;
+    color: #27ba9b;
+}
+
+/* 搜索框 */
+header .bottom .sousuo {
+    position: relative;
+    width: 130px;
+    height: 28px;
+    margin: 20px 15px 20px 58px;
+    border-bottom: 2px solid #e7e7e7;
+}
+
+header .bottom .sousuo button {
+    position: absolute;
+    width: 18px;
+    height: 18px;
+    background: url(../images/sprites.png) -80px -70px;
+}
+
+header .bottom .sousuo input {
+    display: block;
+    float: left;
+    padding: 2px 0 0 31px;
+    width: 130px;
+}
+
+header .bottom .sousuo input::placeholder {
+    color: #ccc;
+}
+
+/* 购物车 */
+header .bottom .car {
+    position: relative;
+    margin-top: 24px;
+    width: 22px;
+    height: 22px;
+    background: url(../images/sprites.png) -120px -70px;
+}
+
+header .bottom .car span {
+    position: absolute;
+    top: -5px;
+    right: -50%;
+    height: 15px;
+    padding: 0 6px;
+    background-color: #e26237;
+    border-radius: 7px;
+    font: 12px/15px 'PingFangSC-Regular', '微软雅黑';
+    color: #fff;
+}
+
+/* 站底top部分样式 */
+footer .top {
+    padding: 70px 0 40px;
+}
+
+footer .top .main>div {
+    padding-top: 5px;
+}
+
+footer .top .service {
+    width: 192px;
+    margin-left: 60px;
+}
+
+footer .top .guanzhu {
+    width: 192px;
+    margin-left: 118px;
+}
+
+footer .top .service h3,
+footer .top .guanzhu h3,
+footer .top .down h3,
+footer .top .tel h3 {
+    text-align: center;
+    font-weight: normal;
+    color: #999;
+}
+
+footer .top .service .fl,
+footer .top .service .fr,
+footer .top .guanzhu .fl,
+footer .top .guanzhu .fr {
+    width: 93px;
+    height: 93px;
+    margin-top: 30px;
+    text-align: center;
+    color: #999;
+    border: 1px solid #eee;
+}
+
+footer .top .service .tubiao,
+footer .top .guanzhu .tubiao {
+    width: 36px;
+    height: 29px;
+    margin: 25px auto 10px;
+    background: url(../images/sprites.png);
+}
+
+footer .top .service .fl .tubiao {
+    background-position: -249px -69px;
+}
+
+footer .top .service .fl:hover .tubiao {
+    background-position: -204px -69px;
+}
+
+footer .top .service .fr .tubiao {
+    background-position: -349px -69px;
+}
+
+footer .top .service .fr:hover .tubiao {
+    background-position: -299px -69px;
+}
+
+footer .top .guanzhu .fl .tubiao {
+    background-position: -249px -14px;
+}
+
+footer .top .guanzhu .fl:hover .tubiao {
+    background-position: -204px -14px;
+}
+
+footer .top .guanzhu .fr .tubiao {
+    background-position: -349px -14px;
+}
+
+footer .top .guanzhu .fr:hover .tubiao {
+    background-position: -299px -14px;
+}
+
+footer .top .down {
+    width: 275px;
+    height: 190px;
+    margin: 0 70px 0 93px;
+    padding-right: 35px;
+    border-right: 2px solid #f2f2f2;
+}
+
+footer .top .down .fl {
+    width: 117px;
+    height: 117px;
+    padding: 5px;
+    margin-top: 20px;
+    border: 1px solid #eee;
+}
+
+footer .top .down .fr {
+    width: 105px;
+    margin-top: 30px;
+}
+
+footer .top .down .fr p {
+    font-size: 14px;
+    line-height: 1.6;
+    color: #999;
+}
+
+footer .top .down .fl img {
+    width: 105px;
+}
+
+footer .top .down .fr a {
+    display: block;
+    width: 105px;
+    height: 32px;
+    margin-top: 15px;
+    background-color: #27ba9b;
+    font-size: 14px;
+    line-height: 32px;
+    color: #fff;
+    text-align: center;
+    border-radius: 2px;
+}
+
+footer .top .tel .p1 {
+    margin-top: 40px;
+    font-size: 22px;
+    color: #666;
+}
+
+footer .top .tel .p2 {
+    margin-top: 10px;
+    font-size: 14px;
+    color: #999;
+}
+
+/* 站底bottom部分样式 */
+footer .bottom {
+    height: 342px;
+    background-color: #333;
+}
+
+footer .bottom .d1 {
+    padding-top: 60px;
+    padding-left: 50px;
+    height: 175px;
+    border-bottom: 1px solid #434343;
+}
+
+footer .bottom .d1 li {
+    position: relative;
+    float: left;
+    margin-right: 280px;
+    width: 195px;
+    height: 58px;
+    line-height: 58px;
+}
+
+footer .bottom .d1 li:last-child {
+    margin-right: 0;
+}
+
+/* 通过伪元素添加标签实现精灵图 */
+footer .bottom .d1 li::before {
+    position: absolute;
+    left: 0;
+    top: 0;
+    content: '';
+    width: 58px;
+    height: 58px;
+    background-image: url(../images/sprites.png);
+}
+
+footer .bottom .d1 li span {
+    margin-left: 77px;
+    font-size: 28px;
+    color: #fff;
+}
+
+/* 第二个li里面的berfore添加背景图位置属性 */
+footer .bottom .d1 li:nth-child(2)::before {
+    background-position: -130px 0;
+}
+
+/* 第三个li里面的berfore添加背景图位置属性 */
+footer .bottom .d1 li:nth-child(3)::before {
+    background-position: -64px 0;
+}
+
+footer .bottom .d2 {
+    padding-top: 40px;
+    font-size: 14px;
+    color: #999;
+    text-align: center;
+}
+
+footer .bottom .d2 a {
+    color: #999;
+}
+
+footer .bottom .d2 p {
+    margin-bottom: 12px;
+}
